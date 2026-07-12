@@ -10,48 +10,12 @@ export default function GaleriaSection(): React.JSX.Element {
     <div id="galeria" data-section="galeria">
         <SectionErrorBoundary name="galeria">
               <FeaturesImageBento
-          tag="Nuestra Galería"
-          title="Clientes felices"
-          description="Echa un vistazo a nuestros pacientes consentidos después de su sesión de belleza."
-          items={[
-            {
-              title: "Golden Retriever",
-              description: "Sesión completa",
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-dog-with-clothes_23-2149544886.jpg",
-            },
-            {
-              title: "Gatito Persa",
-              description: "Limpieza de pelaje",
-              imageSrc: "http://img.b2bpic.net/free-photo/cute-dog-making-mess_23-2149544943.jpg",
-            },
-            {
-              title: "Poodle Toy",
-              description: "Corte de pelo",
-              imageSrc: "http://img.b2bpic.net/free-photo/dryin-process-small-dog-sits-table-dog-drying-by-professional_1157-48815.jpg",
-            },
-            {
-              title: "Schnauzer",
-              description: "Corte estético",
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-blow-drying-dog_23-2149652719.jpg",
-            },
-            {
-              title: "Beagle",
-              description: "Spa completo",
-              imageSrc: "http://img.b2bpic.net/free-photo/adorable-smiley-dog-covered-with-towel_23-2148935360.jpg",
-            },
-            {
-              title: "Labrador",
-              description: "Baño profundo",
-              imageSrc: "http://img.b2bpic.net/free-photo/veterinarian-taking-care-pet-dog_23-2149198628.jpg",
-            },
-            {
-              title: "Yorkie",
-              description: "Corte de uñas",
-              imageSrc: "http://img.b2bpic.net/free-photo/washing-pet-dog-home_23-2149627217.jpg",
-            },
-          ]}
-          textAnimation="fade"
-        />
+        tag="Nuestra Galería"
+        title="Clientes felices"
+        description="Echa un vistazo a nuestros pacientes consentidos después de su sesión de belleza."
+        items={[{"imageSrc":"http://img.b2bpic.net/free-photo/high-angle-dog-with-clothes_23-2149544886.jpg","description":"","title":""},{"description":"","imageSrc":"http://img.b2bpic.net/free-photo/cute-dog-making-mess_23-2149544943.jpg","title":""},{"title":"","imageSrc":"http://img.b2bpic.net/free-photo/dryin-process-small-dog-sits-table-dog-drying-by-professional_1157-48815.jpg","description":""},{"title":"","description":"","imageSrc":"http://img.b2bpic.net/free-photo/front-view-woman-blow-drying-dog_23-2149652719.jpg"},{"title":"","description":"","imageSrc":"http://img.b2bpic.net/free-photo/adorable-smiley-dog-covered-with-towel_23-2148935360.jpg"},{"title":"","imageSrc":"http://img.b2bpic.net/free-photo/veterinarian-taking-care-pet-dog_23-2149198628.jpg","description":""},{"description":"","imageSrc":"http://img.b2bpic.net/free-photo/washing-pet-dog-home_23-2149627217.jpg","title":""}]}
+        textAnimation="fade"
+      />
         </SectionErrorBoundary>
       </div>
   );
